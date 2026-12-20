@@ -1,0 +1,13 @@
+.venv/
+data/
+work/
+artifacts/
+__pycache__/
+*.egg-info/
+.*_cache/
+.ipynb_checkpoints/
+.DS_Store
+/answer.csv
+/.answer*.tmp
+/build/
+/dist/
